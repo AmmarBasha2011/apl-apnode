@@ -1,0 +1,20 @@
+{
+  "name": "apnode",
+  "package": "apnode",
+  "version": "1.0.0",
+  "title": "مكتبة apnode — مكتبة apnode للغة APL للغة APL",
+  "description": "مكتبة apnode للغة APL. كلمات عربية للغة APL تلف حزمة apnode.",
+  "entry": "apnode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apnode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "apnode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-apnode"
+}
