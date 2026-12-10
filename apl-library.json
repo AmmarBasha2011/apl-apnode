@@ -3,7 +3,7 @@
  "package": "apnode",
  "version": "1.0.0",
  "title": "مكتبة apnode للغة APL",
- "description": "مكتبة apnode للغة APL. كلمات عربية للغة APL تلف حزمة apnode.",
+ "description": "أدوات تعبيرات نمطية بأسماء عربية: البحث والمطابقة في النصوص.",
  "entry": "apnode_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
